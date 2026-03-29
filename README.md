@@ -126,3 +126,8 @@ python -m pytest -q
 ```
 
 License: Apache License 2.0, see `LICENSE`.
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/yiwenlu66-piloty).
+
