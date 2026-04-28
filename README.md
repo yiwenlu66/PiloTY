@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/yiwenlu66-piloty-badge.png)](https://mseep.ai/app/yiwenlu66-piloty)
+
 <p align="center">
   <img src="assets/logo.png" alt="PiloTY logo" width="220" />
 </p>
